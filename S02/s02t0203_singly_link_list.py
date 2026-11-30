@@ -42,6 +42,7 @@ class Singly_Linked_List:
             self.tail = new_node
          # incremento en el 1 tamaño 
         self.size += 1
+        return
  
      current = self.head
      prev = None 
@@ -58,18 +59,36 @@ class Singly_Linked_List:
           self.tail = new_node
           self.size += 1
           return
+     #Si llegamos a una posicion intermedia
+     new_node.next = current
+     prev.next = new_node
+     self.size += 1
+
+  def print_list(self):
+    current = self.head
+    while current :
+        print(current.data)
+        current = current.next
+    print("None")      
+
 
 
 def main():
   my_list = Singly_Linked_List()
   #agregar elementos a la lista
-  my_list.append(30)
-  my_list.append(59)
-  my_list.append(80)
-  my_list.append(100)
-  #recorrer la lista
-  for value in my_list.head.iter():
-    print(f" {value}, ",end=" ")
+  my_list.append("strong bread flour")
+  my_list.append("fresh baker´s yeast")
+  my_list.append("sugar")
+  my_list.append("Eggs")
+
+  #imprimiendo la lista
+  my_list.print_list()
+
+  print("\n--- insertando dato intermedio ---\n")
+
+  my_list.append_at_location("salt", 2)
+  my_list.print_list()
+
 
 #1 creo funcion principal
 # def main():
@@ -80,3 +99,5 @@ def main():
  #evaluo el valor name __name__
 if __name__ == "__main__":
    main()
+
+   
