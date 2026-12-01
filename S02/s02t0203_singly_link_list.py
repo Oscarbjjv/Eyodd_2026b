@@ -1,6 +1,6 @@
 # Importando nodo
 from s02t0107_1d_linked_list import Node 
-# Creando la clase de una lista enlaz
+# Creando la clase de una lista enlaza
 
 class SinglyLinkList:
     # constructor 
@@ -22,7 +22,7 @@ class SinglyLinkList:
         else:
             self.tail = new_node
             self.head = new_node
-        # se incrementa size en 
+        # se incrementa size en 1
         self.size += 1
 
     # insertando en posición intermedia 
@@ -88,7 +88,7 @@ def main():
     #imprimiendo lista 
     my_list.print_list()
 
-    print("\n----Insertando dato intermedio---\n")
+    print("\n----Insertando dato intermedio---")
 
     my_list.append_at_location("salt", 2)
 
